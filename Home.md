@@ -4,7 +4,7 @@ Drupal module that shows a particular paragraph field based on the node path.
 
 
 
-### **Explanation of the Code**
+### Explanation of the Code
 
 1. **Path Matching Logic**:
    - The `PathMatcher` service is used to determine which paragraphs to display based on the current path.
@@ -18,7 +18,7 @@ Drupal module that shows a particular paragraph field based on the node path.
 
 ---
 
-### **Enable the Module**
+### Enable the Module
 
 1. Place the module in the `modules/custom` directory.
 2. Enable it using Drush or the admin UI:
@@ -30,7 +30,7 @@ drush cr
 
 ---
 
-### 7. **Test the Module**
+### Test the Module
 
 1. Create or edit a node with the specified paragraph field (`field_paragraph_content`).
 2. Visit the node's path (e.g., `/special-path` or `/another-path/some-page`).
